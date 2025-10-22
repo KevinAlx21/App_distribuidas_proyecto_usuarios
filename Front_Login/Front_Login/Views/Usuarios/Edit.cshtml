@@ -1,0 +1,24 @@
+﻿@model Front_Login.Models.Usuario
+
+<h2>Editar Usuario</h2>
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="IdUsuario" />
+
+    <div class="form-group">
+        <label>Nombres</label>
+        <input asp-for="NombreUsuario" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Apellidos</label>
+        <input asp-for="ApellidosUsuario" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Email</label>
+        <input asp-for="EmailUsuario" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
